@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Doe - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div id="loader">
+        <div class="spinner"></div>
+        <div id="progress-container">
+            <div id="progress-bar"></div>
+            <span id="progress-text" role="status" aria-live="polite">Loading... 0%</span>
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-switcher" aria-label="Toggle dark mode">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1 class="reveal">John Doe</h1>
+                <p class="reveal">A passionate developer creating modern web experiences.</p>
+                <a href="#projects" class="cta-button reveal">View My Work</a>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <h2 class="reveal">My Projects</h2>
+            <div class="project-grid">
+                <article class="project-card reveal">
+                    <img src="https://placehold.co/600x400/3498db/ffffff?text=Project+1" alt="A placeholder image for Project 1" loading="lazy" width="600" height="400">
+                    <div class="project-info">
+                        <h3>Project One</h3>
+                        <p>A brief description of the first project, highlighting the technologies used and the problems solved.</p>
+                        <div class="tags">
+                            <span>JavaScript</span>
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <img src="https://placehold.co/600x400/2ecc71/ffffff?text=Project+2" alt="A placeholder image for Project 2" loading="lazy" width="600" height="400">
+                    <div class="project-info">
+                        <h3>Project Two</h3>
+                        <p>A brief description of the second project, highlighting the technologies used and the problems solved.</p>
+                        <div class="tags">
+                            <span>API</span>
+                            <span>React</span>
+                            <span>Node.js</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <img src="https://placehold.co/600x400/e74c3c/ffffff?text=Project+3" alt="A placeholder image for Project 3" loading="lazy" width="600" height="400">
+                    <div class="project-info">
+                        <h3>Project Three</h3>
+                        <p>A brief description of the third project, highlighting the technologies used and the problems solved.</p>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>SQL</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <img src="https://placehold.co/600x400/f1c40f/ffffff?text=Project+4" alt="A placeholder image for Project 4" loading="lazy" width="600" height="400">
+                    <div class="project-info">
+                        <h3>Project Four</h3>
+                        <p>A brief description of the fourth project, highlighting the technologies used and the problems solved.</p>
+                        <div class="tags">
+                            <span>UX/UI</span>
+                            <span>Figma</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <h2 class="reveal">About Me</h2>
+            <div class="about-content">
+                <img src="https://placehold.co/400x400/bdc3c7/ffffff?text=John+Doe" alt="A portrait of John Doe" class="reveal" width="150" height="150">
+                <p class="reveal">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum. Cras venenatis euismod malesuada. Nulla facilisi. Duis et ultricies orci. Morbi mollis, justo non consequat elementum, libero quam dictum elit, sit amet tincidunt quam arcu nec ante.</p>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2 class="reveal">Get In Touch</h2>
+            <form id="contact-form" class="reveal">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 John Doe. All rights reserved.</p>
+    </footer>
+</body>
+</html>
